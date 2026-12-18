@@ -1,2 +1,2 @@
 # k-mdb
-k-anonymity tool for mongodb collection
+k-anonymity checker and anonymizer for MongoDB collections
