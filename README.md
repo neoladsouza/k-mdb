@@ -1,2 +1,2 @@
-# k-mdb
-k-anonymity checker for MongoDB collections
+# k-nested
+k-anonymity checker for nested collections
